@@ -1,0 +1,3 @@
+data/incidents_export.csv
+data/*.csv
+!monthly_tickets_pivot.csv
